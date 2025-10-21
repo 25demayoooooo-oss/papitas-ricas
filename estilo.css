@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f9f9ff;
+    color: #333;
+}
+
+/* 🔹 Barra superior */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #6A1B9A;
+    color: white;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: white;
+    object-fit: cover;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #E91E63;
+}
+
+.boton-matricula {
+    background: #E91E63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-matricula:hover {
+    background: #ff4d8c;
+}
+
+/* 🔹 Portada principal */
+.portada {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.texto-portada {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.texto-portada h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.texto-portada p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.texto-portada button {
+    background-color: #E91E63;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.texto-portada button:hover {
+    background-color: #ff4d8c;
+}
+
+/* 🔹 Sección de sedes */
+.banner {
+    text-align: center;
+    background: linear-gradient(180deg, #fff, #f3e5f5);
+    padding: 60px 20px;
+}
+
+.banner h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #6A1B9A;
+    background-color: #E91E63;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+.sedes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.sede {
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    padding: 15px;
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.sede:hover {
+    transform: scale(1.05);
+}
+
+.sede img {
+    width: 100%;
+    border-radius: 10px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.sede h3 {
+    margin-top: 10px;
+    color: #6A1B9A;
+    font-size: 18px;
+}
+
+/* 🔹 Redes sociales */
+.redes {
+    position: fixed;
+    top: 40%;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.redes img {
+    width: 40px;
+    transition: 0.3s;
+}
+
+.redes img:hover {
+    transform: scale(1.1);
+}
+
+/* 🔹 WhatsApp */
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+}
+
+.whatsapp img {
+    width: 55px;
+    transition: 0.3s;
+}
+
+.whatsapp img:hover {
+    transform: scale(1.1);
+}
